@@ -1,0 +1,545 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dentist Casa Grande AZ | Ehrbright &amp; Hankel Family Dentistry</title>
+  <meta name="description" content="Ehrbright & Hankel Family Dentistry — friendly, professional dental care for all ages in Casa Grande, Arizona. Cleanings, implants, crowns, whitening, root canals and more.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,700;12..96,800&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="icon" href="assets/images/favicon.png">
+
+  <script>document.documentElement.classList.add("js")</script>
+  <link rel="stylesheet" href="assets/css/effects.css?v=7">
+  <link rel="stylesheet" href="assets/css/booking.css">
+  <style type="text/tailwindcss">
+    @theme {
+      --font-display: "Bricolage Grotesque", sans-serif;
+      --font-body: "Manrope", sans-serif;
+      --color-navy-950: #07182b;
+      --color-navy-900: #0c2744;
+      --color-navy-800: #123a63;
+      --color-navy-700: #34506e;
+      --color-sun-500: #ffbd45;
+      --color-sun-400: #ffd07a;
+      --color-sun-100: #fff2d9;
+      --color-aqua-300: #9bd8fa;
+      --color-aqua-100: #dff2fd;
+      --color-mist-50: #f2f8fc;
+      --color-mist-100: #e4f0f9;
+      --color-brand-700: #0f5596;
+      --color-brand-600: #1a68b0;
+      --color-brand-500: #2a86d6;
+      --animate-float: float 7s ease-in-out infinite;
+      --animate-float-slow: float 11s ease-in-out infinite;
+      --animate-marquee: marquee 38s linear infinite;
+      --animate-pulse-ring: pulse-ring 2.2s ease-out infinite;
+      @keyframes float { 0%,100% { transform: translateY(0) } 50% { transform: translateY(-14px) } }
+      @keyframes marquee { from { transform: translateX(0) } to { transform: translateX(-50%) } }
+      @keyframes pulse-ring { 0% { box-shadow: 0 0 0 0 rgb(159 227 201 / .7) } 100% { box-shadow: 0 0 0 12px rgb(159 227 201 / 0) } }
+    }
+    section[id] { scroll-margin-top: 5.5rem; }
+    :focus-visible { outline: 3px solid var(--color-brand-500); outline-offset: 2px; }
+    .js .reveal { opacity: 0; transform: translateY(28px); transition: opacity .8s cubic-bezier(.2,.7,.2,1), transform .8s cubic-bezier(.2,.7,.2,1); }
+    .js .reveal.is-visible { opacity: 1; transform: none; }
+    .glow-card { --x: 50%; --y: 50%; background-image: radial-gradient(420px circle at var(--x) var(--y), rgb(224 122 85 / .12), transparent 45%); }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { animation: none !important; transition: none !important; }
+      .js .reveal { opacity: 1; transform: none; }
+    }
+  </style>
+  <script src="assets/js/tailwind.js"></script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Dentist",
+    "name": "Ehrbright & Hankel Family Dentistry",
+    "image": "assets/images/logo-transparent.png",
+    "telephone": "+1-520-836-8776",
+    "email": "office@ehrbrightfamilydentistry.com",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "1895 N Trekell Rd. #1",
+      "addressLocality": "Casa Grande",
+      "addressRegion": "AZ",
+      "postalCode": "85122",
+      "addressCountry": "US"
+    },
+    "openingHoursSpecification": [
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday"], "opens": "07:30", "closes": "16:00" },
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": "Friday", "opens": "07:30", "closes": "12:00" }
+    ]
+  }
+  </script>
+</head>
+
+<body class="bg-mist-50 font-body text-navy-900 antialiased selection:bg-sun-400 selection:text-white">
+
+  <!-- ============ HEADER ============ -->
+  <header id="top" class="fixed inset-x-0 top-0 z-50 px-3 pt-3 sm:px-6">
+    <nav id="navbar" aria-label="Main" class="mx-auto flex max-w-7xl items-center justify-between gap-3 rounded-2xl border border-white bg-white px-4 py-2.5 shadow-lg shadow-navy-950/10 backdrop-blur-xl sm:px-5">
+      <a href="index.html" class="shrink-0"><img src="assets/images/logo.svg" width="1945" height="525" alt="Ehrbright Family Dentistry, home" class="h-9 w-auto sm:h-12"></a>
+      <ul class="hidden items-center text-sm font-semibold text-navy-800 lg:flex">
+        <li><a href="index.html" class="navlink px-3.5 py-2 transition hover:text-brand-600 block whitespace-nowrap">Home</a></li>
+<li><a href="our-practice.html" class="navlink px-3.5 py-2 transition hover:text-brand-600 block whitespace-nowrap">Our Practice</a></li>
+<li><a href="our-team.html" class="navlink px-3.5 py-2 transition hover:text-brand-600 block whitespace-nowrap">Our Team</a></li>
+<li class="group relative"><a href="services.html" class="navlink px-3.5 py-2 transition hover:text-brand-600 block whitespace-nowrap">Services <span aria-hidden="true" class="text-xs">▾</span></a>
+          <div class="invisible absolute left-1/2 top-full w-[26rem] -translate-x-1/2 pt-4 opacity-0 transition group-focus-within:visible group-focus-within:opacity-100 group-hover:visible group-hover:opacity-100"><ul class="grid grid-cols-2 rounded-2xl border border-navy-900/10 bg-white p-2 shadow-2xl"><li><a href="services/teeth-whitening.html" class="block rounded-xl px-4 py-2.5 hover:bg-mist-100 hover:text-brand-600">Teeth Whitening</a></li><li><a href="services/crowns-bridges.html" class="block rounded-xl px-4 py-2.5 hover:bg-mist-100 hover:text-brand-600">Crowns &amp; Bridges</a></li><li><a href="services/fillings-or-inlays.html" class="block rounded-xl px-4 py-2.5 hover:bg-mist-100 hover:text-brand-600">Fillings or Inlays</a></li><li><a href="services/cosmetic-dentistry.html" class="block rounded-xl px-4 py-2.5 hover:bg-mist-100 hover:text-brand-600">Cosmetic Dentistry</a></li><li><a href="services/implant-dentistry.html" class="block rounded-xl px-4 py-2.5 hover:bg-mist-100 hover:text-brand-600">Implant Dentistry</a></li><li><a href="services/childrens-dentistry.html" class="block rounded-xl px-4 py-2.5 hover:bg-mist-100 hover:text-brand-600">Children's Dentistry</a></li><li><a href="services/osa-snoring.html" class="block rounded-xl px-4 py-2.5 hover:bg-mist-100 hover:text-brand-600">OSA &amp; Snoring</a></li><li><a href="services/jaw-joint-treatment.html" class="block rounded-xl px-4 py-2.5 hover:bg-mist-100 hover:text-brand-600">Jaw Joint Treatment</a></li><li><a href="services/dentures-partials.html" class="block rounded-xl px-4 py-2.5 hover:bg-mist-100 hover:text-brand-600">Dentures &amp; Partials</a></li><li><a href="services/oral-surgery.html" class="block rounded-xl px-4 py-2.5 hover:bg-mist-100 hover:text-brand-600">Oral Surgery</a></li><li><a href="services/gum-treatments.html" class="block rounded-xl px-4 py-2.5 hover:bg-mist-100 hover:text-brand-600">Gum Treatments</a></li><li><a href="services/root-canal-treatment.html" class="block rounded-xl px-4 py-2.5 hover:bg-mist-100 hover:text-brand-600">Root Canal Treatment</a></li></ul></div></li>
+<li><a href="index.html#patients" class="navlink px-3.5 py-2 transition hover:text-brand-600 block whitespace-nowrap">Patients</a></li>
+<li><a href="contact.html" class="navlink px-3.5 py-2 transition hover:text-brand-600 block whitespace-nowrap">Contact Us</a></li>
+      </ul>
+      <div class="flex items-center gap-2">
+        <a href="tel:+15208368776" class="hidden items-center gap-2 whitespace-nowrap rounded-full border border-navy-900/15 px-4 py-2.5 text-sm font-semibold text-navy-900 transition hover:bg-mist-100 md:inline-flex lg:hidden xl:inline-flex"><svg class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 6.75c0 8.28 6.72 15 15 15h2.25a2.25 2.25 0 0 0 2.25-2.25v-1.37c0-.52-.35-.97-.85-1.09l-4.42-1.1c-.44-.11-.9.05-1.17.41l-.97 1.29a1.13 1.13 0 0 1-1.21.38 12.04 12.04 0 0 1-7.14-7.14 1.13 1.13 0 0 1 .38-1.21l1.29-.97c.36-.27.52-.73.41-1.17l-1.1-4.42a1.13 1.13 0 0 0-1.09-.85H4.5A2.25 2.25 0 0 0 2.25 4.5v2.25Z"/></svg> (520) 836-8776</a>
+        <a href="index.html#appointment" class="btn inline-flex whitespace-nowrap rounded-full bg-navy-900 px-4 py-2.5 text-sm font-bold text-white transition hover:bg-navy-700 sm:px-5">Book visit</a>
+        <button id="menuBtn" type="button" aria-label="Menu" aria-controls="mobileMenu" aria-expanded="false" class="grid h-11 w-11 place-items-center rounded-xl text-navy-900 hover:bg-mist-100 lg:hidden"><svg class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+      </div>
+    </nav>
+    <div id="mobileMenu" class="mx-auto mt-2 hidden max-w-7xl rounded-2xl border border-navy-900/10 bg-white p-3 shadow-xl lg:hidden">
+      <ul class="grid gap-1 font-semibold"><li><a href="index.html" class="block rounded-xl px-4 py-3 hover:bg-mist-100">Home</a></li><li><a href="our-practice.html" class="block rounded-xl px-4 py-3 hover:bg-mist-100">Our Practice</a></li><li><a href="our-team.html" class="block rounded-xl px-4 py-3 hover:bg-mist-100">Our Team</a></li><li><a href="services.html" class="block rounded-xl px-4 py-3 hover:bg-mist-100">Services</a></li><li><a href="index.html#patients" class="block rounded-xl px-4 py-3 hover:bg-mist-100">Patients</a></li><li><a href="contact.html" class="block rounded-xl px-4 py-3 hover:bg-mist-100">Contact Us</a></li></ul>
+      <div class="mt-3 grid grid-cols-2 gap-2">
+        <a href="tel:+15208368776" class="rounded-xl bg-navy-900 px-4 py-3 text-center text-sm font-bold text-white">Call us</a>
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=Ehrbright+Family+Dentistry+1895+N+Trekell+Rd+Casa+Grande+AZ+85122" target="_blank" rel="noopener" class="rounded-xl border border-navy-900/20 px-4 py-3 text-center text-sm font-bold">Directions</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ============ HERO ============ -->
+    <section id="hero" class="hero-bg relative isolate overflow-hidden pb-10">
+      <div aria-hidden="true" class="absolute inset-0 -z-10 overflow-hidden"><div class="glow glow-a"></div><div class="glow glow-b"></div><div class="glow glow-c"></div></div>
+      <div class="mx-auto grid max-w-7xl items-center gap-10 px-5 pb-10 pt-28 sm:px-8 lg:grid-cols-[1.06fr_1fr] lg:gap-12 lg:pb-9">
+        <div>
+          <p class="fade-up font-semibold text-brand-700" style="--d:.1s">Family dentist in Casa Grande, Arizona</p>
+          <h1 class="mt-4 font-display text-[2.6rem] font-extrabold leading-[1.03] tracking-tight text-navy-900 sm:text-6xl lg:text-[3.2rem] xl:text-[3.75rem]">
+            <span class="rise"><span style="--d:.1s">Friendly professional</span></span>
+            <span class="rise"><span style="--d:.22s">staff, who</span></span>
+            <span class="rise"><span style="--d:.34s" class="text-brand-600">always listen.</span></span>
+          </h1>
+          <svg aria-hidden="true" class="h-8 w-60 text-sun-500 sm:w-[21rem]" viewBox="0 0 320 34" fill="none"><path class="draw" pathLength="1" d="M6 5c70 32 220 34 308 0" stroke="currentColor" stroke-width="7" stroke-linecap="round"/></svg>
+          <p class="fade-up mt-4 max-w-md text-lg leading-relaxed text-navy-700" style="--d:.5s">Cleanings, crowns, implants, root canals and more, for patients of all ages.</p>
+          <div class="fade-up mt-7 flex flex-wrap gap-3" style="--d:.62s">
+            <a href="#quickBook" class="btn group inline-flex items-center gap-3 rounded-full bg-brand-700 px-7 py-4 font-bold text-white hover:bg-brand-600">Book an appointment <svg class="h-5 w-5 transition group-hover:translate-x-1" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-6-6 6 6-6 6"/></svg></a>
+            <a href="tel:+15208368776" class="btn inline-flex items-center gap-2 rounded-full bg-white px-6 py-4 font-bold text-navy-900"><svg class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 6.75c0 8.28 6.72 15 15 15h2.25a2.25 2.25 0 0 0 2.25-2.25v-1.37c0-.52-.35-.97-.85-1.09l-4.42-1.1c-.44-.11-.9.05-1.17.41l-.97 1.29a1.13 1.13 0 0 1-1.21.38 12.04 12.04 0 0 1-7.14-7.14 1.13 1.13 0 0 1 .38-1.21l1.29-.97c.36-.27.52-.73.41-1.17l-1.1-4.42a1.13 1.13 0 0 0-1.09-.85H4.5A2.25 2.25 0 0 0 2.25 4.5v2.25Z"/></svg> (520) 836-8776</a>
+          </div>
+        </div>
+
+        <!-- Photo grid: each tile is a small slideshow (assets/js/effects.js) -->
+        <div class="tiles-wrap">
+        <div class="tiles">
+          <div class="tile tile-main" data-slides data-fx="circle" style="--d:0.05s">
+            <a href="services.html" class="slide is-on"><img src="assets/images/family.webp" fetchpriority="high" alt="Smiling family" style="object-position:52% 0"><span class="tile-label">Family dentistry</span></a>
+            <a href="services/cosmetic-dentistry.html" class="slide" inert><img src="assets/images/hero-smile.jpg" decoding="sync" alt="Man with a bright smile" style="object-position:100% 45%"><span class="tile-label">Cosmetic dentistry</span></a>
+            <a href="services/childrens-dentistry.html" class="slide" inert><img src="assets/images/services/childrens-dentistry.jpg" decoding="sync" alt="Three children brushing their teeth" style="object-position:50% 30%"><span class="tile-label">Children's dentistry</span></a>
+            <a href="services/teeth-whitening.html" class="slide" inert><img src="assets/images/smile-woman.jpg" decoding="sync" alt="Smiling woman" style="object-position:50% 24%"><span class="tile-label">Teeth whitening</span></a>
+          </div>
+          <div class="tile tile-doc" data-slides data-fx="up" style="--d:0.2s">
+            <a href="our-team.html" class="slide is-on"><img src="assets/images/team/ehrbright.jpg" fetchpriority="high" alt="" style="object-position:50% 10%"><span class="tile-label">Dr. Ehrbright</span></a>
+            <a href="our-team.html" class="slide" inert><img src="assets/images/team/hatch.jpg" decoding="sync" alt="" style="object-position:50% 90%"><span class="tile-label">Dr. Hatch</span></a>
+          </div>
+          <a href="contact.html" class="tile tile-open" style="--d:.32s">
+            <svg aria-hidden="true" class="clock" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"><circle cx="24" cy="24" r="20"/><path class="hand-m" d="M24 24V11"/><path d="M24 24l8 5"/></svg>
+            <span><span class="block text-sm font-semibold">Today</span><span id="heroStatus" class="block font-display text-lg font-bold leading-tight">Mon–Thu 7:30–4</span></span>
+          </a>
+          <div class="tile tile-team" data-slides data-fx="side" style="--d:0.44s">
+            <a href="our-team.html" class="slide is-on"><img src="assets/images/team-photo.jpg" fetchpriority="high" alt="" style="object-position:50% 12%"><span class="tile-label">Meet our team</span></a>
+            <a href="our-practice.html" class="slide" inert><img src="assets/images/office.jpg" decoding="sync" alt="" style="object-position:50% 60%"><span class="tile-label">Our office</span></a>
+          </div>
+        </div>
+        <div class="slide-nav"><button type="button" id="slidePause" aria-label="Pause slideshow" aria-pressed="false"><svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path class="i-pause" d="M4 3h3v10H4zM9 3h3v10H9z"/><path class="i-play" d="M5 2.5 13 8l-8 5.5z"/></svg></button></div>
+        </div>
+      </div>
+      <div class="booking-wrap">
+        <form id="quickBook" class="quick-book" aria-labelledby="quick-title">
+          <div class="quick-intro">
+            <svg aria-hidden="true" width="38" height="38" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M7.5 3v4m9-4v4M3 10h18m-13 5 2.5 2.5L16 13"/></svg>
+            <h2 id="quick-title">Book your appointment</h2>
+            <a href="#appointment" class="full-calendar">View full calendar</a>
+          </div>
+          <div class="quick-fields">
+            <label class="booking-field"><span>Reason for visit</span><select id="qbReason" required></select></label>
+            <fieldset class="quick-dates"><legend>Preferred day</legend><div id="qbDays"></div></fieldset>
+            <label class="booking-field"><span>Preferred time</span><select id="qbTime" required></select></label>
+            <button type="submit" class="booking-primary">Continue</button>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <!-- ============ SERVICES ============ -->
+    <section id="services" class="bg-white py-20 sm:py-28">
+      <div class="mx-auto max-w-7xl px-5 sm:px-8">
+        <div class="reveal flex flex-col justify-between gap-5 md:flex-row md:items-end">
+          <h2 class="max-w-2xl text-balance font-display text-4xl font-bold tracking-tight sm:text-5xl">Complete dental care for every smile in the family</h2>
+          <a href="services.html" class="font-bold text-brand-600 underline decoration-2 underline-offset-8 hover:decoration-sun-500">View all services</a>
+        </div>
+        <div class="stagger mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-4"><a href="services/cosmetic-dentistry.html" class="pic relative block aspect-[4/5] rounded-[1.75rem] sm:aspect-[3/4]">
+            <img src="assets/images/services/cosmetic-dentistry.jpg" alt="" loading="lazy" class="absolute inset-0 h-full w-full object-cover object-[50%_25%]">
+            <span class="absolute inset-0 bg-gradient-to-t from-navy-950/90 via-navy-950/25 via-45% to-transparent"></span>
+            <span class="absolute inset-x-0 bottom-0 p-6 text-white"><span class="block font-display text-2xl font-bold">Cosmetic Dentistry</span>
+            <span class="more"><span><span class="block pt-2 text-sm text-white/90">Non-surgical options to refine the look of your smile.</span><span class="mt-3 inline-block font-bold text-sun-400">Learn more →</span></span></span></span></a><a href="services/implant-dentistry.html" class="pic relative block aspect-[4/5] rounded-[1.75rem] sm:aspect-[3/4]">
+            <img src="assets/images/services/implant-dentistry.jpg" alt="" loading="lazy" class="tilt absolute inset-0 h-full w-full object-cover ">
+            <span class="absolute inset-0 bg-gradient-to-t from-navy-950/90 via-navy-950/25 via-45% to-transparent"></span>
+            <span class="absolute inset-x-0 bottom-0 p-6 text-white"><span class="block font-display text-2xl font-bold">Implant Dentistry</span>
+            <span class="more"><span><span class="block pt-2 text-sm text-white/90">Long-lasting replacement when a whole tooth is lost.</span><span class="mt-3 inline-block font-bold text-sun-400">Learn more →</span></span></span></span></a><a href="services/crowns-bridges.html" class="pic relative block aspect-[4/5] rounded-[1.75rem] sm:aspect-[3/4]">
+            <img src="assets/images/services/crowns-bridges.jpg" alt="" loading="lazy" class="absolute inset-0 h-full w-full object-cover ">
+            <span class="absolute inset-0 bg-gradient-to-t from-navy-950/90 via-navy-950/25 via-45% to-transparent"></span>
+            <span class="absolute inset-x-0 bottom-0 p-6 text-white"><span class="block font-display text-2xl font-bold">Crowns &amp; Bridges</span>
+            <span class="more"><span><span class="block pt-2 text-sm text-white/90">Restore strength and fill gaps with natural-looking work.</span><span class="mt-3 inline-block font-bold text-sun-400">Learn more →</span></span></span></span></a><a href="services/dentures-partials.html" class="pic relative block aspect-[4/5] rounded-[1.75rem] sm:aspect-[3/4]">
+            <img src="assets/images/services/dentures-partials.jpg" alt="" loading="lazy" class="absolute inset-0 h-full w-full object-cover ">
+            <span class="absolute inset-0 bg-gradient-to-t from-navy-950/90 via-navy-950/25 via-45% to-transparent"></span>
+            <span class="absolute inset-x-0 bottom-0 p-6 text-white"><span class="block font-display text-2xl font-bold">Dentures &amp; Partials</span>
+            <span class="more"><span><span class="block pt-2 text-sm text-white/90">Comfortable, well-fitting full and partial dentures.</span><span class="mt-3 inline-block font-bold text-sun-400">Learn more →</span></span></span></span></a></div>
+        <div class="stagger mt-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-4"><a href="services/teeth-whitening.html" class="group flex items-center gap-4 rounded-2xl bg-mist-50 p-3 transition-colors duration-300 hover:bg-brand-700 hover:text-white">
+            <img src="assets/images/services/teeth-whitening.jpg" alt="" loading="lazy" class="h-16 w-16 shrink-0 rounded-xl object-cover transition duration-500 group-hover:scale-105"><span class="font-display text-lg font-bold leading-tight">Teeth Whitening</span><span aria-hidden="true" class="ml-auto pr-2 text-xl text-brand-600 transition group-hover:translate-x-1 group-hover:text-brand-600">→</span></a><a href="services/fillings-or-inlays.html" class="group flex items-center gap-4 rounded-2xl bg-mist-50 p-3 transition-colors duration-300 hover:bg-brand-700 hover:text-white">
+            <img src="assets/images/services/fillings-or-inlays.jpg" alt="" loading="lazy" class="h-16 w-16 shrink-0 rounded-xl object-cover transition duration-500 group-hover:scale-105"><span class="font-display text-lg font-bold leading-tight">Fillings or Inlays</span><span aria-hidden="true" class="ml-auto pr-2 text-xl text-brand-600 transition group-hover:translate-x-1 group-hover:text-brand-600">→</span></a><a href="services/childrens-dentistry.html" class="group flex items-center gap-4 rounded-2xl bg-mist-50 p-3 transition-colors duration-300 hover:bg-brand-700 hover:text-white">
+            <img src="assets/images/services/childrens-dentistry.jpg" alt="" loading="lazy" class="h-16 w-16 shrink-0 rounded-xl object-cover transition duration-500 group-hover:scale-105"><span class="font-display text-lg font-bold leading-tight">Children's Dentistry</span><span aria-hidden="true" class="ml-auto pr-2 text-xl text-brand-600 transition group-hover:translate-x-1 group-hover:text-brand-600">→</span></a><a href="services/osa-snoring.html" class="group flex items-center gap-4 rounded-2xl bg-mist-50 p-3 transition-colors duration-300 hover:bg-brand-700 hover:text-white">
+            <img src="assets/images/services/osa-snoring.jpg" alt="" loading="lazy" class="h-16 w-16 shrink-0 rounded-xl object-cover transition duration-500 group-hover:scale-105"><span class="font-display text-lg font-bold leading-tight">OSA &amp; Snoring</span><span aria-hidden="true" class="ml-auto pr-2 text-xl text-brand-600 transition group-hover:translate-x-1 group-hover:text-brand-600">→</span></a><a href="services/jaw-joint-treatment.html" class="group flex items-center gap-4 rounded-2xl bg-mist-50 p-3 transition-colors duration-300 hover:bg-brand-700 hover:text-white">
+            <img src="assets/images/services/jaw-joint-treatment.jpg" alt="" loading="lazy" class="h-16 w-16 shrink-0 rounded-xl object-cover transition duration-500 group-hover:scale-105"><span class="font-display text-lg font-bold leading-tight">Jaw Joint Treatment</span><span aria-hidden="true" class="ml-auto pr-2 text-xl text-brand-600 transition group-hover:translate-x-1 group-hover:text-brand-600">→</span></a><a href="services/oral-surgery.html" class="group flex items-center gap-4 rounded-2xl bg-mist-50 p-3 transition-colors duration-300 hover:bg-brand-700 hover:text-white">
+            <img src="assets/images/services/oral-surgery.jpg" alt="" loading="lazy" class="h-16 w-16 shrink-0 rounded-xl object-cover transition duration-500 group-hover:scale-105"><span class="font-display text-lg font-bold leading-tight">Oral Surgery</span><span aria-hidden="true" class="ml-auto pr-2 text-xl text-brand-600 transition group-hover:translate-x-1 group-hover:text-brand-600">→</span></a><a href="services/gum-treatments.html" class="group flex items-center gap-4 rounded-2xl bg-mist-50 p-3 transition-colors duration-300 hover:bg-brand-700 hover:text-white">
+            <img src="assets/images/services/gum-treatments.jpg" alt="" loading="lazy" class="h-16 w-16 shrink-0 rounded-xl object-cover transition duration-500 group-hover:scale-105"><span class="font-display text-lg font-bold leading-tight">Gum Treatments</span><span aria-hidden="true" class="ml-auto pr-2 text-xl text-brand-600 transition group-hover:translate-x-1 group-hover:text-brand-600">→</span></a><a href="services/root-canal-treatment.html" class="group flex items-center gap-4 rounded-2xl bg-mist-50 p-3 transition-colors duration-300 hover:bg-brand-700 hover:text-white">
+            <img src="assets/images/services/root-canal-treatment.jpg" alt="" loading="lazy" class="h-16 w-16 shrink-0 rounded-xl object-cover transition duration-500 group-hover:scale-105"><span class="font-display text-lg font-bold leading-tight">Root Canal Treatment</span><span aria-hidden="true" class="ml-auto pr-2 text-xl text-brand-600 transition group-hover:translate-x-1 group-hover:text-brand-600">→</span></a></div>
+      </div>
+    </section>
+
+    <!-- ============ ABOUT / ESTHETICS ============ -->
+    <section class="relative overflow-hidden bg-mist-100 py-24 sm:py-32">
+      <div class="mx-auto grid max-w-7xl items-center gap-16 px-5 sm:px-8 lg:grid-cols-2">
+        <div class="stagger relative order-2 lg:order-1">
+          <div class="grid grid-cols-2 gap-4">
+            <img src="assets/images/smile-woman.jpg" width="640" height="958" loading="lazy" alt="Smiling woman" class="tilt aspect-[3/4] w-full rounded-3xl object-cover shadow-xl">
+            <img src="assets/images/services/implant-dentistry.jpg" loading="lazy" alt="Illustration of a dental implant" class="tilt mt-12 aspect-[3/4] w-full rounded-3xl object-cover shadow-xl">
+          </div>
+          
+        </div>
+
+        <div class="reveal order-1 lg:order-2">
+          <h2 class="text-balance font-display text-4xl font-bold tracking-tight sm:text-5xl">A brighter smile, with or without surgery</h2>
+          <p class="mt-6 text-lg leading-relaxed text-navy-700">
+            Many cosmetic improvements don't need surgery at all. Bridges, crowns, fillings, inlays and professional whitening can transform the way your smile looks and feels. When a whole tooth needs replacing, dental implants offer a long-lasting, natural-looking solution.
+          </p>
+
+          <ul class="mt-8 grid gap-3 sm:grid-cols-2">
+            <li class="flex items-center gap-3 rounded-2xl bg-white/70 p-4 font-semibold backdrop-blur"><span class="grid h-8 w-8 place-items-center rounded-full bg-aqua-100 text-navy-800">✓</span>Non-surgical cosmetics</li>
+            <li class="flex items-center gap-3 rounded-2xl bg-white/70 p-4 font-semibold backdrop-blur"><span class="grid h-8 w-8 place-items-center rounded-full bg-aqua-100 text-navy-800">✓</span>Whole-tooth implants</li>
+            <li class="flex items-center gap-3 rounded-2xl bg-white/70 p-4 font-semibold backdrop-blur"><span class="grid h-8 w-8 place-items-center rounded-full bg-aqua-100 text-navy-800">✓</span>Professional whitening</li>
+            <li class="flex items-center gap-3 rounded-2xl bg-white/70 p-4 font-semibold backdrop-blur"><span class="grid h-8 w-8 place-items-center rounded-full bg-aqua-100 text-navy-800">✓</span>Crowns, inlays &amp; bridges</li>
+          </ul>
+
+          <figure class="mt-10 rounded-3xl border border-navy-900/10 bg-navy-900 p-7 text-white shadow-2xl">
+            <div class="font-display text-xl leading-snug">
+              The dental office of Chris Ehrbright, D.D.S. is pleased to welcome you to our practice and to invite you to be one of our patients here in Casa Grande, AZ.
+            </div>
+            <figcaption class="mt-5 flex items-center gap-3">
+              <img src="assets/images/team/ehrbright.jpg" alt="" loading="lazy" class="h-14 w-14 rounded-full object-cover">
+              <span>
+                <span class="block font-bold">Chris Ehrbright, D.D.S.</span>
+                <span class="block text-sm text-white/60">Ehrbright &amp; Hankel Family Dentistry</span>
+              </span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ DOCTORS ============ -->
+    <section class="bg-white py-20 sm:py-28"><div class="mx-auto max-w-7xl px-5 sm:px-8 grid items-center gap-12 lg:grid-cols-[.8fr_1.2fr]">
+      <div class="reveal"><h2 class="text-balance font-display text-4xl font-bold tracking-tight sm:text-5xl">Meet the doctors behind the smiles</h2>
+        <p class="mt-5 text-lg leading-relaxed text-navy-700">Gentle, friendly dentistry for every member of the family, from a team that works with your schedule and respects your time.</p>
+        <a href="our-team.html" class="btn mt-8 inline-flex rounded-full bg-brand-700 px-7 py-4 font-bold text-white">Meet the whole team</a></div>
+      <div class="stagger grid gap-5 sm:grid-cols-2"><a href="our-team.html" class="tilt group block overflow-hidden rounded-[1.75rem] bg-mist-50"><span class="pic block"><img src="assets/images/team/ehrbright.jpg" alt="Chris Ehrbright, D.D.S." loading="lazy" class="aspect-square w-full object-cover object-top"></span><span class="block p-6"><span class="block font-display text-2xl font-bold">Chris Ehrbright, D.D.S.</span><span class="mt-1 block text-navy-700">General and pediatric dentistry</span></span></a><a href="our-team.html" class="tilt group block overflow-hidden rounded-[1.75rem] bg-mist-50"><span class="pic block"><img src="assets/images/team/hatch.jpg" alt="Dr. Sean Hatch" loading="lazy" class="aspect-square w-full object-cover object-top"></span><span class="block p-6"><span class="block font-display text-2xl font-bold">Dr. Sean Hatch</span><span class="mt-1 block text-navy-700">General dentistry and oral surgery. Speaks Spanish.</span></span></a></div>
+    </div></section>
+
+    <!-- ============ YOUR VISIT (process) ============ -->
+    <section class="py-24 sm:py-32">
+      <div class="mx-auto max-w-7xl px-5 sm:px-8">
+        <div class="reveal mx-auto max-w-2xl text-center">
+          <h2 class="text-balance font-display text-4xl font-bold tracking-tight sm:text-5xl">Four easy steps to a healthier smile.</h2>
+        </div>
+
+        <ol class="stagger relative mt-16 grid gap-6 md:grid-cols-4">
+          
+          <li class="relative rounded-3xl bg-mist-50 p-6 text-center transition duration-300 hover:-translate-y-2 hover:bg-aqua-100">
+            <span class="mx-auto grid h-14 w-14 place-items-center rounded-2xl bg-brand-700 font-display text-xl font-bold text-white">1</span>
+            <h3 class="mt-5 font-display text-lg font-bold">Pick a day &amp; time</h3>
+            <p class="mt-2 text-sm text-navy-700">Use the booking form below or give our office a call.</p>
+          </li>
+          <li class="relative rounded-3xl bg-mist-50 p-6 text-center transition duration-300 hover:-translate-y-2 hover:bg-aqua-100">
+            <span class="mx-auto grid h-14 w-14 place-items-center rounded-2xl bg-brand-700 font-display text-xl font-bold text-white">2</span>
+            <h3 class="mt-5 font-display text-lg font-bold">Fill in your forms</h3>
+            <p class="mt-2 text-sm text-navy-700">Save time by completing new patient forms online.</p>
+          </li>
+          <li class="relative rounded-3xl bg-mist-50 p-6 text-center transition duration-300 hover:-translate-y-2 hover:bg-aqua-100">
+            <span class="mx-auto grid h-14 w-14 place-items-center rounded-2xl bg-brand-700 font-display text-xl font-bold text-white">3</span>
+            <h3 class="mt-5 font-display text-lg font-bold">Meet your dentist</h3>
+            <p class="mt-2 text-sm text-navy-700">We listen first, then explain your options clearly.</p>
+          </li>
+          <li class="relative rounded-3xl bg-mist-50 p-6 text-center transition duration-300 hover:-translate-y-2 hover:bg-aqua-100">
+            <span class="mx-auto grid h-14 w-14 place-items-center rounded-2xl bg-brand-700 font-display text-xl font-bold text-white">4</span>
+            <h3 class="mt-5 font-display text-lg font-bold">Smile with confidence</h3>
+            <p class="mt-2 text-sm text-navy-700">Follow-ups and care tracked in your patient portal.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ REVIEW + TEAM ============ -->
+    <section class="overflow-hidden bg-brand-700 py-20 text-white sm:py-28">
+      <div class="mx-auto max-w-7xl px-5 sm:px-8 grid items-center gap-12 lg:grid-cols-[1.1fr_1fr]">
+        <div class="reveal">
+          <h2 class="text-lg font-bold text-aqua-300">What our patients say</h2>
+          <blockquote class="mt-5 text-pretty font-display text-2xl font-semibold leading-snug sm:text-[2rem]">“Thank you for completing the molar extractions yesterday. The procedure was relatively quick, and your technique was so smooth that the experience became a positive one. <span class="text-sun-500">I feel you have remarkable skills, and I'm blessed to have you as my dentist.</span>”</blockquote>
+          <p class="mt-6 text-lg font-bold">Kenn</p>
+          <a href="https://www.google.com/maps/search/?api=1&amp;query=Ehrbright+Family+Dentistry+1895+N+Trekell+Rd+Casa+Grande+AZ+85122" target="_blank" rel="noopener" class="btn mt-8 inline-flex rounded-full border border-white/40 px-6 py-3 font-bold hover:bg-white/10">Find us on Google</a>
+        </div>
+        <div class="grid gap-4">
+          <div><a href="our-team.html" class="pic wipe block"><img src="assets/images/team-photo.jpg" width="1653" height="831" loading="lazy" alt="The Ehrbright Family Dentistry team" class="w-full"></a></div>
+          <div><a href="our-practice.html" class="pic wipe block"><img src="assets/images/office.jpg" width="1120" height="500" loading="lazy" alt="Our office in Casa Grande" class="w-full"></a></div>
+        </div>
+      </div>
+      <div class="mt-20 overflow-hidden border-t border-white/20 pt-10"><div class="strip items-center"><img src="assets/images/affiliations/ada.png" alt="American Dental Association" class="h-12 w-auto max-w-[160px] mx-10 object-contain"><img src="assets/images/affiliations/azda.png" alt="Arizona Dental Association" class="h-12 w-auto max-w-[160px] mx-10 object-contain"><img src="assets/images/affiliations/spear.png" alt="Spear Faculty Club" class="h-12 w-auto max-w-[160px] mx-10 object-contain"><img src="assets/images/affiliations/aadsm.png" alt="American Academy of Dental Sleep Medicine" class="h-12 w-auto max-w-[160px] mx-10 object-contain"><img src="assets/images/affiliations/agd.png" alt="Academy of General Dentistry" class="h-12 w-auto max-w-[160px] mx-10 object-contain"><img src="assets/images/affiliations/aaid.png" alt="American Academy of Implant Dentistry" class="h-12 w-auto max-w-[160px] mx-10 object-contain"><span aria-hidden="true" class="flex items-center"><img src="assets/images/affiliations/ada.png" alt="" class="h-12 w-auto max-w-[160px] mx-10 object-contain"><img src="assets/images/affiliations/azda.png" alt="" class="h-12 w-auto max-w-[160px] mx-10 object-contain"><img src="assets/images/affiliations/spear.png" alt="" class="h-12 w-auto max-w-[160px] mx-10 object-contain"><img src="assets/images/affiliations/aadsm.png" alt="" class="h-12 w-auto max-w-[160px] mx-10 object-contain"><img src="assets/images/affiliations/agd.png" alt="" class="h-12 w-auto max-w-[160px] mx-10 object-contain"><img src="assets/images/affiliations/aaid.png" alt="" class="h-12 w-auto max-w-[160px] mx-10 object-contain"></span></div></div>
+    </section>
+
+    <!-- ============ APPOINTMENT ============ -->
+    <section id="appointment" aria-labelledby="booking-title">
+      <div class="booking-wrap">
+        <header class="booking-heading">
+          <h2 id="booking-title">Request an appointment</h2>
+          <p>Choose your preferred visit. Our Casa Grande team will contact you to confirm.</p>
+        </header>
+        <form id="bookingForm" class="booking-layout" aria-labelledby="booking-title">
+          <div class="booking-panel">
+            <ol class="booking-steps" aria-label="Appointment steps">
+              <li aria-current="step"><span>1</span> Visit preferences</li>
+              <li><span>2</span> Patient details</li>
+            </ol>
+            <section id="visitStep" class="booking-step" aria-labelledby="visit-title">
+              <h3 id="visit-title" tabindex="-1">Visit preferences</h3>
+              <label class="booking-field"><span>Reason for visit</span><select id="visitReason" required></select></label>
+              <div class="schedule-grid">
+                <fieldset class="calendar-field"><legend>Preferred day</legend>
+                  <div class="calendar-box">
+                    <div class="calendar-nav">
+                      <button type="button" id="calPrev" aria-label="Previous month">‹</button>
+                      <p id="calMonth" aria-live="polite"></p>
+                      <button type="button" id="calNext" aria-label="Next month">›</button>
+                    </div>
+                    <div class="calendar-week" aria-hidden="true"><span>Su</span><span>Mo</span><span>Tu</span><span>We</span><span>Th</span><span>Fr</span><span>Sa</span></div>
+                    <div id="calGrid"></div>
+                  </div>
+                </fieldset>
+                <fieldset><legend>Preferred time</legend>
+                  <div id="timeSlots"><p class="time-empty">Choose a day on the calendar to see times.</p></div>
+                  <p class="time-zone">All times are Arizona time.</p>
+                </fieldset>
+              </div>
+              <p id="visitError" role="alert" hidden class="booking-error"></p>
+              <div class="booking-actions"><button type="button" id="toDetails" class="booking-primary">Continue to patient details</button></div>
+            </section>
+            <fieldset id="detailsStep" class="booking-step" disabled hidden>
+              <legend class="booking-step-title" id="details-title" tabindex="-1">Patient details</legend>
+              <fieldset><legend>Patient type</legend>
+                <div class="patient-types">
+                  <label><input type="radio" name="patientType" value="New patient" checked><span>New patient</span></label>
+                  <label><input type="radio" name="patientType" value="Existing patient"><span>Existing patient</span></label>
+                </div>
+              </fieldset>
+              <div class="contact-grid">
+                <label class="booking-field"><span>Full name</span><input name="name" required autocomplete="name"></label>
+                <label class="booking-field"><span>Phone number</span><input name="phone" type="tel" required autocomplete="tel"></label>
+                <label class="booking-field wide"><span>Email <small>(optional)</small></span><input name="email" type="email" autocomplete="email"></label>
+                <label class="booking-field wide"><span>Notes for our team <small>(optional)</small></span><textarea name="notes" rows="2"></textarea></label>
+              </div>
+              <p class="booking-help">Send the prepared request from your email app. Our team will follow up to confirm your visit.</p>
+              <div class="booking-actions"><button type="button" id="backToVisit" class="booking-back">Back to preferences</button><button type="submit" class="booking-primary">Open email request</button></div>
+              <p id="formSuccess" class="booking-message" role="status" hidden>Send the draft in your email app to complete your request. You can also call our office to book.</p>
+            </fieldset>
+          </div>
+          <aside class="booking-summary" aria-label="Visit summary">
+            <div class="office-photo"><img src="assets/images/office.jpg" alt="Ehrbright Family Dentistry office" loading="lazy"><span>Casa Grande, AZ</span></div>
+            <div class="summary-body">
+              <h3>Your visit</h3>
+              <dl><div><dt>Reason for visit</dt><dd id="sumReason">Choose a service</dd></div>
+              <div><dt>Preferred day</dt><dd id="sumDay">Choose a day</dd></div>
+              <div><dt>Preferred time</dt><dd id="sumTime">Choose a time</dd></div></dl>
+              <div class="office-details"><h4>Prefer to call?</h4><a href="tel:+15208368776">(520) 836-8776</a>
+                <p>Mon–Thu 7:30 AM–4 PM<br>Fri 7:30 AM–noon</p></div>
+            </div>
+          </aside>
+        </form>
+      </div>
+    </section>
+
+    <!-- ============ PATIENT RESOURCES ============ -->
+    <section id="patients" class="bg-mist-100 py-24 sm:py-28">
+      <div class="mx-auto max-w-7xl px-5 sm:px-8">
+        <div class="reveal max-w-2xl">
+          <h2 class="text-balance font-display text-4xl font-bold tracking-tight sm:text-5xl">Everything you need, ready before you arrive.</h2>
+        </div>
+        <div class="mt-12 grid gap-5 md:grid-cols-3">
+          <a href="https://www.ident.ws/template_include/new_patient_sign_in.do?site=17199&amp;practiceId=54993" target="_blank" rel="noopener" class="reveal group relative overflow-hidden rounded-3xl bg-white p-8 shadow-sm transition hover:-translate-y-1 hover:shadow-xl">
+            <span class="grid h-14 w-14 place-items-center rounded-2xl bg-sun-100 text-2xl"><svg class="h-7 w-7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><path d="M8 3h8l4 4v14H4V3h4m1 9h6m-6 4h6"/></svg></span>
+            <h3 class="mt-6 font-display text-2xl font-bold">New Patient Forms</h3>
+            <p class="mt-2 text-navy-700">Complete your paperwork at home and spend less time in the waiting room.</p>
+            <span class="mt-6 inline-block font-bold text-brand-600 transition group-hover:translate-x-1">Open forms →</span>
+          </a>
+          <a href="https://www.ident.ws/template_include/pi_login.jsp?site=17199&amp;practiceId=54993&amp;page=Patient+Information" target="_blank" rel="noopener" class="reveal group relative overflow-hidden rounded-3xl bg-navy-900 p-8 text-white shadow-sm transition hover:-translate-y-1 hover:shadow-xl">
+            <span class="grid h-14 w-14 place-items-center rounded-2xl bg-white/10 text-2xl"><svg class="h-7 w-7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><path d="M6 11V8a6 6 0 0 1 12 0v3M5 11h14v10H5zM12 15v2"/></svg></span>
+            <h3 class="mt-6 font-display text-2xl font-bold">Patient Portal</h3>
+            <p class="mt-2 text-white/70">View appointments and stay connected with our office securely online.</p>
+            <span class="mt-6 inline-block font-bold text-aqua-300 transition group-hover:translate-x-1">Log in →</span>
+          </a>
+          <a href="contact.html" class="reveal group relative overflow-hidden rounded-3xl bg-white p-8 shadow-sm transition hover:-translate-y-1 hover:shadow-xl">
+            <span class="grid h-14 w-14 place-items-center rounded-2xl bg-aqua-100 text-2xl"><svg class="h-7 w-7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/></svg></span>
+            <h3 class="mt-6 font-display text-2xl font-bold">Ask us a question</h3>
+            <p class="mt-2 text-navy-700">Not sure what you need? Send our office a message.</p>
+            <span class="mt-6 inline-block font-bold text-brand-600 transition group-hover:translate-x-1">Contact us →</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FAQ ============ -->
+    <section class="py-24 sm:py-32">
+      <div class="mx-auto grid max-w-7xl gap-12 px-5 sm:px-8 lg:grid-cols-12">
+        <div class="reveal lg:col-span-4">
+          <h2 class="text-balance font-display text-4xl font-bold tracking-tight">Questions? We've got answers.</h2>
+          <p class="mt-4 text-navy-700">Can't find what you're looking for? Call us at (520) 836-8776 and our friendly team will help.</p>
+        </div>
+        <div class="space-y-3 lg:col-span-8">
+          <details class="reveal group rounded-2xl border border-navy-900/10 bg-white p-6 open:shadow-lg" open>
+            <summary class="flex cursor-pointer list-none items-center justify-between gap-4 font-display text-lg font-bold">Do you treat children?<span class="grid h-8 w-8 shrink-0 place-items-center rounded-full bg-mist-100 transition group-open:rotate-45">+</span></summary>
+            <p class="mt-4 text-navy-700">Yes. We're a family practice serving patients of all ages, including children's dentistry.</p>
+          </details>
+          <details class="reveal group rounded-2xl border border-navy-900/10 bg-white p-6 open:shadow-lg">
+            <summary class="flex cursor-pointer list-none items-center justify-between gap-4 font-display text-lg font-bold">What should I do in a dental emergency?<span class="grid h-8 w-8 shrink-0 place-items-center rounded-full bg-mist-100 transition group-open:rotate-45">+</span></summary>
+            <p class="mt-4 text-navy-700">Call our office at (520) 836-8776. Drs. Ehrbright and Hankel are available for dental emergencies.</p>
+          </details>
+          <details class="reveal group rounded-2xl border border-navy-900/10 bg-white p-6 open:shadow-lg">
+            <summary class="flex cursor-pointer list-none items-center justify-between gap-4 font-display text-lg font-bold">Do you offer dental implants?<span class="grid h-8 w-8 shrink-0 place-items-center rounded-full bg-mist-100 transition group-open:rotate-45">+</span></summary>
+            <p class="mt-4 text-navy-700">Yes. Implants are one of the best options when a whole tooth needs to be replaced. Book a consultation to find out if they're right for you.</p>
+          </details>
+          <details class="reveal group rounded-2xl border border-navy-900/10 bg-white p-6 open:shadow-lg">
+            <summary class="flex cursor-pointer list-none items-center justify-between gap-4 font-display text-lg font-bold">Can you help with snoring or sleep apnea?<span class="grid h-8 w-8 shrink-0 place-items-center rounded-full bg-mist-100 transition group-open:rotate-45">+</span></summary>
+            <p class="mt-4 text-navy-700">We offer OSA &amp; snoring treatment as well as jaw joint (TMJ) treatment. Ask us about your options at your next visit.</p>
+          </details>
+          <details class="reveal group rounded-2xl border border-navy-900/10 bg-white p-6 open:shadow-lg">
+            <summary class="flex cursor-pointer list-none items-center justify-between gap-4 font-display text-lg font-bold">What are your office hours?<span class="grid h-8 w-8 shrink-0 place-items-center rounded-full bg-mist-100 transition group-open:rotate-45">+</span></summary>
+            <p class="mt-4 text-navy-700">Monday to Thursday 7:30 AM – 4:00 PM, and Friday 7:30 AM – 12:00 PM. We're closed on weekends.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section id="contact" class="px-3 pb-3 sm:px-6 sm:pb-6">
+      <div class="relative mx-auto max-w-7xl overflow-hidden rounded-[2.5rem] bg-navy-900 text-white">
+        <div aria-hidden="true" class="absolute -left-20 bottom-0 h-80 w-80 rounded-full bg-sun-500/25 blur-3xl"></div>
+        <div class="relative grid lg:grid-cols-2">
+          <div class="p-8 sm:p-14">
+            <h2 class="reveal mt-3 font-display text-4xl font-bold tracking-tight sm:text-5xl">Visit us in Casa Grande.</h2>
+
+            <div class="reveal mt-10 grid gap-4 sm:grid-cols-2">
+              <a href="https://www.google.com/maps/search/?api=1&amp;query=Ehrbright+Family+Dentistry+1895+N+Trekell+Rd+Casa+Grande+AZ+85122" target="_blank" rel="noopener" class="rounded-2xl border border-white/10 bg-white/5 p-5 backdrop-blur transition hover:bg-white/10">
+                <p class="text-xs font-semibold uppercase tracking-wider text-white/50">Address</p>
+                <p class="mt-2 font-bold leading-snug">1895 N Trekell Rd. #1<br>Casa Grande, AZ 85122</p>
+              </a>
+              <div class="rounded-2xl border border-white/10 bg-white/5 p-5 backdrop-blur">
+                <p class="text-xs font-semibold uppercase tracking-wider text-white/50">Phone &amp; fax</p>
+                <a href="tel:+15208368776" class="mt-2 block font-bold hover:text-sun-400">(520) 836-8776</a>
+                <p class="text-white/70">Fax (520) 426-9060</p>
+              </div>
+              <a href="mailto:office@ehrbrightfamilydentistry.com" class="rounded-2xl border border-white/10 bg-white/5 p-5 backdrop-blur transition hover:bg-white/10 sm:col-span-2">
+                <p class="text-xs font-semibold uppercase tracking-wider text-white/50">Email</p>
+                <p class="mt-2 break-all font-bold">office@ehrbrightfamilydentistry.com</p>
+              </a>
+            </div>
+
+            <div class="reveal mt-4 rounded-2xl border border-white/10 bg-white/5 p-5 backdrop-blur">
+              <div class="flex items-center justify-between">
+                <p class="text-xs font-semibold uppercase tracking-wider text-white/50">Office hours</p>
+                <span id="openBadge" class="rounded-full px-3 py-1 text-xs font-bold"></span>
+              </div>
+              <ul id="hoursList" class="mt-3 divide-y divide-white/10 text-sm"></ul>
+            </div>
+          </div>
+
+          <div class="min-h-[420px] p-3 lg:p-4">
+            <iframe title="Map to Ehrbright & Hankel Family Dentistry" src="https://maps.google.com/maps?q=1895%20N%20Trekell%20Rd%20%231%2C%20Casa%20Grande%2C%20AZ%2085122&t=&z=15&ie=UTF8&iwloc=&output=embed" class="h-full min-h-[420px] w-full rounded-[2rem] border-0 grayscale-[30%]" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="px-5 py-12 sm:px-8">
+    <div class="mx-auto flex max-w-7xl flex-col gap-8 md:flex-row md:items-center md:justify-between">
+      <a href="index.html" class="w-fit"><img src="assets/images/logo.svg" width="1945" height="525" alt="Ehrbright Family Dentistry, home" class="h-14 w-auto"></a>
+      <ul class="flex flex-wrap gap-x-6 gap-y-2 text-sm font-semibold text-navy-700">
+        <li><a href="index.html" class="hover:text-brand-600">Home</a></li><li><a href="our-practice.html" class="hover:text-brand-600">Our Practice</a></li><li><a href="our-team.html" class="hover:text-brand-600">Our Team</a></li><li><a href="services.html" class="hover:text-brand-600">Services</a></li><li><a href="contact.html" class="hover:text-brand-600">Contact Us</a></li>
+        <li><a href="https://www.ident.ws/template_include/new_patient_sign_in.do?site=17199&amp;practiceId=54993" target="_blank" rel="noopener" class="hover:text-brand-600">New Patient Forms</a></li><li><a href="https://www.ident.ws/template_include/pi_login.jsp?site=17199&amp;practiceId=54993&amp;page=Patient+Information" target="_blank" rel="noopener" class="hover:text-brand-600">Patient Portal</a></li>
+      </ul>
+    </div>
+    <div class="mx-auto mt-8 flex max-w-7xl flex-col gap-3 border-t border-navy-900/10 pt-6 text-xs text-navy-700 md:flex-row md:justify-between">
+      <p>© <span id="year"></span> Ehrbright &amp; Hankel Family Dentistry. All rights reserved.</p>
+      <p>Some restrictions apply. <a href="our-practice.html#nondiscrimination" class="underline">Nondiscrimination notice</a></p>
+    </div>
+  </footer>
+
+  <!-- Back to top -->
+  <a href="#top" id="toTop" aria-label="Back to top" class="fixed bottom-5 right-5 z-40 grid h-12 w-12 translate-y-20 place-items-center rounded-full bg-navy-900 text-white opacity-0 shadow-xl transition duration-500 hover:bg-sun-500">↑</a>
+
+  <script>
+    /* ---------- Data ---------- */
+    const reasons = ["Cleaning & check-up", "Teeth whitening", "Crown / bridge", "Filling", "Implant consult", "Child's visit", "Dentures", "Tooth pain", "Other"];
+    // Office hours: 0 = Sun ... 6 = Sat  [openMinutes, closeMinutes]
+    const HOURS = { 1: [450, 960], 2: [450, 960], 3: [450, 960], 4: [450, 960], 5: [450, 720] };
+    const DAY_NAMES = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"];
+
+    /* ---------- Scroll reveal ---------- */
+    const io = new IntersectionObserver(entries => {
+      entries.forEach(en => { if (en.isIntersecting) { en.target.classList.add("is-visible"); io.unobserve(en.target); } });
+    }, { threshold: 0.12 });
+    document.querySelectorAll(".reveal").forEach(el => io.observe(el));
+
+    /* ---------- Header / mobile menu / back-to-top ---------- */
+    const toTop = document.getElementById("toTop");
+    window.addEventListener("scroll", () => {
+      toTop.classList.toggle("opacity-0", window.scrollY < 600);
+      toTop.classList.toggle("translate-y-20", window.scrollY < 600);
+    }, { passive: true });
+
+    // close the mobile menu after a tap on a link
+    document.getElementById("mobileMenu").addEventListener("click", e => { if (e.target.closest("a")) { mobileMenu.classList.add("hidden"); menuBtn.setAttribute("aria-expanded", "false"); } });
+    const menuBtn = document.getElementById("menuBtn");
+    const mobileMenu = document.getElementById("mobileMenu");
+    menuBtn.addEventListener("click", () => {
+      const open = mobileMenu.classList.toggle("hidden") === false;
+      menuBtn.setAttribute("aria-expanded", open);
+    });
+
+    /* ---------- Hours + open now ---------- */
+    const fmt = m => { const h = Math.floor(m / 60), mm = m % 60, ap = h >= 12 ? "PM" : "AM"; return `${((h + 11) % 12) + 1}:${String(mm).padStart(2, "0")} ${ap}`; };
+    // Office local time (Arizona), whatever the visitor's time zone is
+    const now = new Date(new Date().toLocaleString("en-US", { timeZone: "America/Phoenix" }));
+    const today = now.getDay();
+    document.getElementById("hoursList").innerHTML = [1, 2, 3, 4, 5, 6, 0].map(d => `
+      <li class="flex justify-between py-2 ${d === today ? "font-bold text-aqua-300" : "text-white/80"}">
+        <span>${DAY_NAMES[d]}</span><span>${HOURS[d] ? fmt(HOURS[d][0]) + " – " + fmt(HOURS[d][1]) : "Closed"}</span>
+      </li>`).join("");
+    const mins = now.getHours() * 60 + now.getMinutes();
+    const isOpen = HOURS[today] && mins >= HOURS[today][0] && mins < HOURS[today][1];
+    const badge = document.getElementById("openBadge");
+    badge.textContent = isOpen ? "● Open now" : "● Closed now";
+    badge.className += isOpen ? " bg-aqua-300/20 text-aqua-300" : " bg-sun-500/20 text-sun-400";
+    document.getElementById("heroStatus").textContent = HOURS[today] ? `${fmt(HOURS[today][0])} – ${fmt(HOURS[today][1])}` : "closed, open again Monday";
+    document.getElementById("year").textContent = now.getFullYear();
+
+  </script>
+  <script src="assets/js/booking.js"></script>
+  <script src="assets/js/effects.js?v=7"></script>
+</body>
+</html>

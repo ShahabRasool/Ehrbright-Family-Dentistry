@@ -1,0 +1,76 @@
+/* Glass theme: one soft colour field behind the whole site, frosted panels on top */
+html { background: #eef7fc; }
+body::before {
+  content: ""; position: fixed; inset: 0; z-index: -2;
+  background:
+    radial-gradient(46vw 46vw at 100% 4%, rgb(112 204 240 / .75), transparent 70%),
+    radial-gradient(44vw 44vw at -4% 34%, rgb(146 186 255 / .6), transparent 70%),
+    radial-gradient(42vw 42vw at 92% 78%, rgb(122 226 214 / .55), transparent 70%),
+    radial-gradient(34vw 34vw at 22% 104%, rgb(255 218 150 / .6), transparent 70%),
+    #eef7fc;
+}
+@media (max-width: 767px) { body::before { background:
+    radial-gradient(90vw 60vh at 110% 0%, rgb(112 204 240 / .75), transparent 70%),
+    radial-gradient(90vw 60vh at -20% 45%, rgb(146 186 255 / .6), transparent 70%),
+    radial-gradient(90vw 60vh at 110% 95%, rgb(122 226 214 / .55), transparent 70%), #eef7fc; } }
+
+.glass, .qb, .book, .menu-pop, .slide-nav, .tile-label {
+  background: linear-gradient(140deg, rgb(255 255 255 / .74), rgb(255 255 255 / .44));
+  -webkit-backdrop-filter: blur(20px) saturate(165%); backdrop-filter: blur(20px) saturate(165%);
+  border: 1px solid rgb(255 255 255 / .8);
+  box-shadow: inset 0 1px 0 rgb(255 255 255 / .9), 0 20px 44px -26px rgb(12 39 68 / .38);
+}
+.glass-dark { background: linear-gradient(140deg, rgb(8 36 66 / .8), rgb(10 62 104 / .66)); -webkit-backdrop-filter: blur(18px) saturate(150%); backdrop-filter: blur(18px) saturate(150%); border: 1px solid rgb(255 255 255 / .24); box-shadow: inset 0 1px 0 rgb(255 255 255 / .2), 0 30px 60px -30px rgb(7 24 43 / .7); }
+.aurora { background: radial-gradient(70% 130% at 100% 0%, rgb(28 168 184 / .5), transparent 70%), radial-gradient(60% 120% at 0% 100%, rgb(36 104 214 / .55), transparent 70%), #0a2a4a; }
+.glass-hover { transition: transform .4s var(--ease), box-shadow .4s, background-color .4s; }
+.glass-hover:hover { transform: translateY(-6px); box-shadow: inset 0 1px 0 #fff, 0 32px 54px -26px rgb(12 39 68 / .5); }
+/* Service links turn solid blue on hover; let that colour show through the glass */
+a.glass.group:hover { background-image: none; }
+
+/* Header and menus */
+#navbar { background: linear-gradient(140deg, rgb(255 255 255 / .93), rgb(255 255 255 / .78)); }
+.menu-pop { background: rgb(255 255 255 / .96); }
+.btn-ghost:hover { background: rgb(255 255 255 / .8); }
+
+/* Hero sits on the shared colour field */
+.hero-bg { background: none; }
+.glow-c { opacity: .45; }
+.tile { border: 1px solid rgb(255 255 255 / .65); }
+.tile-label { background: rgb(255 255 255 / .92); padding: .4rem .85rem; }
+.tile-open { background: rgb(255 189 69 / .9); }
+.slide-nav { background: rgb(255 255 255 / .85); }
+
+/* Booking */
+.qb-row { background: rgb(255 255 255 / .6); }
+.qb .sel { background-color: transparent; }
+.book { border-color: rgb(255 255 255 / .85); }
+.book-nav { background: rgb(255 255 255 / .35); }
+.stepper, .book-nav, .when-times { border-color: rgb(12 39 68 / .1); }
+.opt-box, .slot, .cal-nav, .btn-2, .inp { background: rgb(255 255 255 / .72); }
+.opt :checked + .opt-box { background: #fff; }
+.day { background: rgb(255 255 255 / .8); } .day:disabled { background: none; color: #7e93a8; }
+.seg { background: rgb(12 39 68 / .08); }
+.review { background: rgb(255 255 255 / .6); }
+.book-side { background: linear-gradient(165deg, rgb(10 42 74 / .95), rgb(9 74 110 / .88)); }
+
+/* Review: glass card over the lower part of the team photo, below the faces */
+.review-photo { padding-bottom: 3.5rem; }
+.review-photo > img { width: 100%; height: auto; -webkit-mask: linear-gradient(transparent, #000 12%); mask: linear-gradient(transparent, #000 12%); }
+.review-card { position: relative; margin-top: -2rem; }
+@media (min-width: 1024px) { .review-card { margin-top: max(-15rem, -17vw); display: grid; grid-template-columns: 1fr auto; gap: 1rem 3.5rem; align-items: end; } }
+
+/* Inner page banner: photo under tinted glass */
+.banner { position: relative; isolation: isolate; overflow: hidden; background: #0a2a4a; }
+.banner > img { position: absolute; inset: 0; z-index: -2; width: 100%; height: 100%; object-fit: cover; object-position: 100% 38%; }
+.banner > img.low { object-position: 60% 25%; }
+/* pages without a banner photo */
+.banner:not(:has(> img))::before { background: radial-gradient(60% 140% at 100% 0%, rgb(28 168 184 / .6), transparent 70%), radial-gradient(50% 130% at 45% 100%, rgb(36 104 214 / .55), transparent 70%) !important; }
+.banner::before { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(95deg, rgb(8 36 66 / .96) 0%, rgb(10 70 118 / .86) 48%, rgb(20 130 160 / .3) 100%); }
+@media (max-width: 767px) { .banner::before { background: linear-gradient(100deg, rgb(8 36 66 / .94), rgb(10 70 118 / .78)); } }
+
+.flink { color: var(--color-navy-700); text-underline-offset: 4px; transition: color .2s; } .flink:hover { color: var(--color-brand-600); text-decoration: underline; }
+#contactForm .bg-white { background: rgb(255 255 255 / .75); }
+
+/* People who ask for less transparency, or browsers without blur, get solid panels */
+@media (prefers-reduced-transparency: reduce) { .glass, .qb, .book, .menu-pop, #navbar, .slide-nav, .tile-label { background: #fff; backdrop-filter: none; } .glass-dark { background: #0a2a4a; backdrop-filter: none; } }
+@supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) { .glass, .qb, .book, #navbar { background: rgb(255 255 255 / .94); } .glass-dark { background: rgb(10 42 74 / .95); } }
